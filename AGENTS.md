@@ -121,14 +121,19 @@ orca worktree set --worktree "id:784e2282-99a8-440a-a674-04d9468fd712::E:/AI/orc
 
 ## 远端红线澄清（2026-11-06 老泡儿拍板焊死，Level 1 部门自管铁律之一）
 
-> 本记忆库 `E:/AI/AI_Memory` 的 **origin/main 是唯一真值源**。L1 主管在自己簇路径干完活，**必须 fetch origin/main → merge → 快进 push origin/main**（禁 --force、禁非快进强推），不推就等于活白干在本地、集团不可见。
+> 记忆库现行真源为 `E:/AI/orca_workspaces/00_AI_Memory/AI_Memory`（main，Basic Memory 主库）；旧路径 `E:/AI/AI_Memory` 已退役，仅作历史查阅。记忆库 origin/main 是唯一真值源。L1 主管在自己簇路径干完活，**必须 fetch origin/main → merge → 快进 push origin/main**（禁 --force、禁非快进强推），不推就等于活白干在本地、集团不可见。
 > `E:/AI/BuyBtc` 是**封存快照，永不回写**，缺文件回这里找；它的远端/本地都**只读**，任何人不得 push/pull/改。
-> 两条绝不混淆："远端只读"只针对 `E:/AI/BuyBtc` 封存快照；**本记忆库 AI_Memory 推 origin/main 是 L1 自管的常态动作，不是越界**。
+> 两条绝不混淆："远端只读"只针对 `E:/AI/BuyBtc` 封存快照；**现行记忆库 `E:/AI/orca_workspaces/00_AI_Memory/AI_Memory` 推 origin/main 是 L1 自管的常态动作，不是越界**。
 > 例外（仍须老泡儿点头）：重启后端、改数据库、在建簇/撤簇等 L3 跨切——这些不是"推不推"的问题，是根本不能动，与推送无关。
+
+## Claude Code 自动记忆入口口径（Issue #415 自查补记）
+
+- 本工位入口 `C:\Users\Administrator\.claude\projects\E--AI-orca-workspaces-02-TA-02-TradingAgents-Main\memory\` 应为**目录软链**，指向现行记忆库 vault 真源 `E:/AI/orca_workspaces/00_AI_Memory/AI_Memory/Common-公共库/05-BackupRecovery-备份恢复/claude/auto-memory-vault/E--AI-orca-worktrees-02-TA-TradingAgents-02-00/`；编码工程键 ≠ 工位实体路径，不是副库、也不是会话级临时目录。
+- 2026-12-11 实测：`LinkType` 为空、属性为实体目录（Compressed），**非软链**，已按单上抛 00_01 待按灾备口径统一修正；本部门不越过 L3 权限自建软链。
 
 ## 发文件必须附磁盘绝对路径（焊进集团模板，老泡儿 2026-11-06 拍板）
 
-- 给老泡儿/跨部门发 KPI/复盘/决策类文件必须附磁盘绝对路径（如 `E:/AI/AI_Memory/知识库/xxx.md`），已在集团模板焊死。
+- 给老泡儿/跨部门发 KPI/复盘/决策类文件必须附磁盘绝对路径（如 `E:/AI/orca_workspaces/00_AI_Memory/AI_Memory/知识库/xxx.md`），已在集团模板焊死。
 - 只说"文件在记忆库"不给路径 = 信息不完整，老泡儿/跨部门没法快速定位。
 
 ## 干完活怎么收尾（焊进集团模板，派分身回收链条）
